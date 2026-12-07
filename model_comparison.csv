@@ -1,0 +1,5 @@
+model,cv_macro_f1,cv_sd,test_macro_f1,test_accuracy
+Majority-class baseline,0.217,0.0,0.223,0.503
+Linguistic features (logistic),0.522,0.014,0.479,0.48
+TF-IDF n-grams (logistic),0.481,0.008,0.48,0.494
+TF-IDF + linguistic (logistic),0.572,0.01,0.555,0.564

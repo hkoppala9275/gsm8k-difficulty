@@ -1,0 +1,50 @@
+{
+  "n_train": 7378,
+  "n_test": 1301,
+  "level_share_train": {
+    "medium": 0.483,
+    "easy": 0.35,
+    "hard": 0.168
+  },
+  "best_model": "TF-IDF + linguistic (logistic)",
+  "spearman_steps": 0.601,
+  "spearman_p": 1.2924173528034908e-128,
+  "mae_steps": 0.84,
+  "baseline_mae_steps": 1.04,
+  "spearman_word_count_only": 0.351,
+  "spearman_number_count_only": 0.371,
+  "top_hard_ngrams": [
+    "and",
+    "each",
+    "10",
+    "by",
+    "twice",
+    "remaining",
+    "half",
+    "more",
+    "than",
+    "also",
+    "the remaining",
+    "of the",
+    "per",
+    "their",
+    "of"
+  ],
+  "top_easy_ngrams": [
+    "how many",
+    "how",
+    "many",
+    "what",
+    "does",
+    "if",
+    "did",
+    "what is",
+    "spent",
+    "how old",
+    "john buys",
+    "how long",
+    "if each",
+    "what was",
+    "lunch"
+  ]
+}
